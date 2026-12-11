@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* 60% Warm Rice-Ivory Canvas */
+  --color-rice-canvas: #FAF7F2;
+  --color-rice-paper: #FFFDF9;
+
+  /* 30% Structural Rice-Bran & Plum-Ink Surfaces */
+  --color-rice-bran: #F2ECE2;
+  --color-rice-border: #E4DACB;
+  --color-plum-ink: #261B25;
+  --color-plum-muted: #675765;
+
+  /* 10% Deep Plum, Soft Lavender & Traditional Antique Brass */
+  --color-plum-deep: #5B2C6F;
+  --color-plum-hover: #472058;
+  --color-lavender-soft: #9D74B8;
+  --color-lavender-tint: #EFE6F6;
+  --color-brass-warm: #A67B38;
+  --color-brass-tint: #F7EFE0;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-rice-canvas);
+    color: var(--color-plum-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-plum-deep);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle kolam dot-lattice texture for structural surfaces */
+.rice-surface-texture {
+  background-image:
+    radial-gradient(rgba(91, 44, 111, 0.055) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(166, 123, 56, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}

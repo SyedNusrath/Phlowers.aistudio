@@ -1,0 +1,349 @@
+{
+  "calendarVersion": "2026-2027",
+  "observances": {
+    "2026-11-08": {
+      "label": "Diwali · Lakshmi Pooja",
+      "shortTitle": "Diwali",
+      "kind": "festival",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-11-10": {
+      "label": "Karthika Masam Shuddha · Somavara",
+      "shortTitle": "Karthika Masam",
+      "kind": "karthika",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-11-20": {
+      "label": "Utthana Ekadashi · Tulasi Vivah",
+      "shortTitle": "Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-11-24": {
+      "label": "Karthika Purnima · Dev Deepavali",
+      "shortTitle": "Karthika Purnima",
+      "kind": "purnima",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-01": {
+      "label": "Karthika Bahula Ashtami",
+      "shortTitle": "Karthika Masam",
+      "kind": "karthika",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-04": {
+      "label": "Utpanna Ekadashi · Karthika Masam",
+      "shortTitle": "Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-07": {
+      "label": "Karthika Somavaram · Shiva Pooja",
+      "shortTitle": "Karthika Somavaram",
+      "kind": "karthika",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-08": {
+      "label": "Karthika Amavasya · Polala Amavasya",
+      "shortTitle": "Karthika Amavasya",
+      "kind": "amavasya",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-11": {
+      "label": "Gita Jayanti · Mokshada Ekadashi",
+      "shortTitle": "Mokshada Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Margashirsha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2026-12-14": {
+      "label": "Margashirsha Somavara · Shiva & Tulasi Archana",
+      "shortTitle": "Somavara Pooja",
+      "kind": "karthika",
+      "masam": "Margashirsha",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    },
+    "2026-12-19": {
+      "label": "Vaikunta Ekadashi · Margashirsha",
+      "shortTitle": "Vaikunta Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Margashirsha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2026-12-23": {
+      "label": "Margashirsha Purnima · Dattatreya Jayanti",
+      "shortTitle": "Margashirsha Purnima",
+      "kind": "purnima",
+      "masam": "Margashirsha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2026-12-25": {
+      "label": "Christmas Morning Celebration",
+      "shortTitle": "Christmas",
+      "kind": "festival",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-celebration"
+    },
+    "2027-01-03": {
+      "label": "Saphala Ekadashi",
+      "shortTitle": "Saphala Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-01-07": {
+      "label": "Pausha Amavasya",
+      "shortTitle": "Pausha Amavasya",
+      "kind": "amavasya",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "amavasya"
+    },
+    "2027-01-13": {
+      "label": "Bhogi · Lohri Eve",
+      "shortTitle": "Bhogi / Lohri",
+      "kind": "festival",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-harvest"
+    },
+    "2027-01-14": {
+      "label": "Makar Sankranti · Thai Pongal",
+      "shortTitle": "Makar Sankranti",
+      "kind": "festival",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-harvest"
+    },
+    "2027-01-18": {
+      "label": "Putrada Ekadashi",
+      "shortTitle": "Putrada Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-01-22": {
+      "label": "Pausha Purnima · Thai Poosam",
+      "shortTitle": "Pausha Purnima",
+      "kind": "purnima",
+      "masam": "Pausha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2027-01-26": {
+      "label": "Republic Day Morning",
+      "shortTitle": "Republic Day",
+      "kind": "festival",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-harvest"
+    },
+    "2027-02-02": {
+      "label": "Shattila Ekadashi",
+      "shortTitle": "Shattila Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-02-06": {
+      "label": "Mauni Amavasya",
+      "shortTitle": "Mauni Amavasya",
+      "kind": "amavasya",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "amavasya"
+    },
+    "2027-02-11": {
+      "label": "Vasant Panchami · Saraswati Pooja",
+      "shortTitle": "Vasant Panchami",
+      "kind": "festival",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-navratri"
+    },
+    "2027-02-16": {
+      "label": "Jaya Ekadashi",
+      "shortTitle": "Jaya Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-02-20": {
+      "label": "Magha Purnima",
+      "shortTitle": "Magha Purnima",
+      "kind": "purnima",
+      "masam": "Magha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2027-03-04": {
+      "label": "Vijaya Ekadashi",
+      "shortTitle": "Vijaya Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Phalguna",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-03-06": {
+      "label": "Maha Shivaratri",
+      "shortTitle": "Maha Shivaratri",
+      "kind": "festival",
+      "masam": "Phalguna",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-shivaratri"
+    },
+    "2027-03-08": {
+      "label": "Phalguna Amavasya",
+      "shortTitle": "Phalguna Amavasya",
+      "kind": "amavasya",
+      "masam": "Phalguna",
+      "isKarthikaMasam": false,
+      "recommendationKey": "amavasya"
+    },
+    "2027-03-18": {
+      "label": "Amalaki Ekadashi",
+      "shortTitle": "Amalaki Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Phalguna",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-03-22": {
+      "label": "Phalguna Purnima · Holika Dahan",
+      "shortTitle": "Phalguna Purnima",
+      "kind": "purnima",
+      "masam": "Phalguna",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2027-03-23": {
+      "label": "Holi Morning Celebration",
+      "shortTitle": "Holi",
+      "kind": "festival",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-celebration"
+    },
+    "2027-04-03": {
+      "label": "Papamochani Ekadashi",
+      "shortTitle": "Papamochani Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-04-06": {
+      "label": "Chaitra Amavasya",
+      "shortTitle": "Chaitra Amavasya",
+      "kind": "amavasya",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "amavasya"
+    },
+    "2027-04-07": {
+      "label": "Ugadi · Gudi Padwa · Chaitra Navratri",
+      "shortTitle": "Ugadi / Navratri",
+      "kind": "festival",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-navratri"
+    },
+    "2027-04-15": {
+      "label": "Sri Rama Navami",
+      "shortTitle": "Sri Rama Navami",
+      "kind": "festival",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-navratri"
+    },
+    "2027-04-17": {
+      "label": "Kamada Ekadashi",
+      "shortTitle": "Kamada Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-04-21": {
+      "label": "Chaitra Purnima · Hanuman Jayanti",
+      "shortTitle": "Chaitra Purnima",
+      "kind": "purnima",
+      "masam": "Chaitra",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2027-05-02": {
+      "label": "Varuthini Ekadashi",
+      "shortTitle": "Varuthini Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Vaishakha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-05-06": {
+      "label": "Vaishakha Amavasya",
+      "shortTitle": "Vaishakha Amavasya",
+      "kind": "amavasya",
+      "masam": "Vaishakha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "amavasya"
+    },
+    "2027-05-09": {
+      "label": "Akshaya Tritiya · Parasurama Jayanti",
+      "shortTitle": "Akshaya Tritiya",
+      "kind": "festival",
+      "masam": "Vaishakha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "festival-harvest"
+    },
+    "2027-05-17": {
+      "label": "Mohini Ekadashi",
+      "shortTitle": "Mohini Ekadashi",
+      "kind": "ekadashi",
+      "masam": "Vaishakha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "ekadashi"
+    },
+    "2027-05-20": {
+      "label": "Vaishakha Purnima · Buddha Purnima",
+      "shortTitle": "Vaishakha Purnima",
+      "kind": "purnima",
+      "masam": "Vaishakha",
+      "isKarthikaMasam": false,
+      "recommendationKey": "purnima"
+    },
+    "2027-10-29": {
+      "label": "Diwali · Lakshmi Pooja",
+      "shortTitle": "Diwali",
+      "kind": "festival",
+      "masam": "Karthika Masam",
+      "isKarthikaMasam": true,
+      "recommendationKey": "karthika-masam"
+    }
+  }
+}

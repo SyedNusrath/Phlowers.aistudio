@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "session": {
+    "isAuthenticated": false,
+    "activeUserId": null,
+    "defaultDemoUserId": "usr_ananya_rao"
+  },
+  "users": [
+    {
+      "userId": "usr_ananya_rao",
+      "name": "Ananya Rao",
+      "email": "ananya.rao@phlowers.in",
+      "isDemoMember": true,
+      "createdAt": "2026-08-14T06:00:00.000Z"
+    }
+  ],
+  "preferences": [
+    {
+      "userId": "usr_ananya_rao",
+      "recipientName": "Ananya Rao",
+      "phone": "+91 98450 24109",
+      "streetAddress": "42, 12th Main Road, Indiranagar",
+      "cityPostal": "Bengaluru, Karnataka 560038",
+      "morningWindow": "6:30 AM – 8:00 AM",
+      "gateInstructions": "Ring bell at main gate or place gently inside covered verandah basket.",
+      "defaultGiftNote": "Shubhaarambh — fresh blooms for a bright morning.",
+      "savedFestivals": ["Karthika Masam", "Ekadashi", "Makar Sankranti", "Ugadi"],
+      "favoriteProductIds": ["dawn-pooja-dalia", "rajnigandha-vanda-vessel"]
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "ord_ph_2048",
+      "orderNumber": "PH-2048",
+      "userId": "usr_ananya_rao",
+      "placedAt": "2026-11-28T09:15:00.000Z",
+      "status": "Delivering This Month",
+      "subtotal": 4194,
+      "bundleDiscount": 0,
+      "total": 4194,
+      "deliveryAddress": "42, 12th Main Road, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "productId": "dawn-pooja-dalia",
+          "productName": "Dawn Pooja Dalia Basket",
+          "unitPrice": 499,
+          "quantityPerDay": 1,
+          "monthKey": "2026-12",
+          "deliveryDates": ["2026-12-11", "2026-12-14", "2026-12-19", "2026-12-23"],
+          "morningWindow": "6:30 AM – 8:00 AM",
+          "lineTotal": 1996
+        },
+        {
+          "productId": "rajnigandha-vanda-vessel",
+          "productName": "Rajnigandha, Purple Orchid & Sonchampa",
+          "unitPrice": 1099,
+          "quantityPerDay": 1,
+          "monthKey": "2026-12",
+          "deliveryDates": ["2026-12-18", "2026-12-25"],
+          "morningWindow": "6:30 AM – 8:00 AM",
+          "lineTotal": 2198
+        }
+      ]
+    },
+    {
+      "orderId": "ord_ph_1914",
+      "orderNumber": "PH-1914",
+      "userId": "usr_ananya_rao",
+      "placedAt": "2026-10-29T14:30:00.000Z",
+      "status": "Completed",
+      "subtotal": 8990,
+      "bundleDiscount": 899,
+      "total": 8091,
+      "deliveryAddress": "42, 12th Main Road, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "productId": "toran-haar-combo",
+          "productName": "Mango-Leaf Toran & Rose-Mogra Haar",
+          "unitPrice": 899,
+          "quantityPerDay": 1,
+          "monthKey": "2026-11",
+          "deliveryDates": [
+            "2026-11-02",
+            "2026-11-06",
+            "2026-11-09",
+            "2026-11-13",
+            "2026-11-16",
+            "2026-11-20",
+            "2026-11-23",
+            "2026-11-25",
+            "2026-11-27",
+            "2026-11-30"
+          ],
+          "morningWindow": "6:30 AM – 8:00 AM",
+          "lineTotal": 8990
+        }
+      ]
+    }
+  ]
+}
